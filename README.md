@@ -1,16 +1,43 @@
-# CSE103-Lab-3
-# Developer Portfolio
+# CSE103 Lab 3
 
-**Name:** Ayush Pratap Singh
+This repository contains the organized starter structure for CSE103 Lab 3.
 
-**GitHub:** [My Profile](https://github.com/ayushpratapsingh71900-del)
+## Repository Structure
 
-## Lab Work
+```text
+CSE103-Lab-3/
+├── src/
+│   ├── __init__.py
+│   └── main.py
+├── tests/
+│   ├── __init__.py
+│   └── test_main.py
+├── docs/
+│   └── setup.md
+├── .gitignore
+└── README.md
+```
 
-- [CSE103 Lab 3](https://github.com/ayushpratapsingh71900-del/CSE103-Lab-3)
+## Run the Program
 
-## About Me
+Make sure Python 3 is installed, then run:
 
-I am a B.Tech Computer Science and Engineering student.
-This repository contains my academic work, programming practice,
-documentation, and projects.
+```bash
+python src/main.py
+```
+
+## Run Tests
+
+From the repository root:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+## Documentation
+
+See [docs/setup.md](docs/setup.md) for setup and execution instructions.
+
+## Note
+
+The current `src/main.py` is a simple starter example. Replace or extend it with the actual program required by your Lab 3 task if your instructor specified different functionality.
